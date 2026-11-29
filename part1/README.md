@@ -1,6 +1,6 @@
 # Part 1: EDA, data preparation and AutoViML on Kaggle datasets
 
-**Video walkthrough (code + user journey):** [YouTube: Part 1](https://youtu.be/PART1_VIDEO_ID)
+**Video walkthrough (code + user journey):** [YouTube: Part 1](https://youtu.be/h2lWZXCk91s)
 
 | Notebook | Dataset | Task |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Part 2: Agentic EDA with the AI Data Science Team
 
-**Video walkthrough (code + user journey):** [YouTube: Part 2](https://youtu.be/PART2_VIDEO_ID)
+**Video walkthrough (code + user journey):** [YouTube: Part 2](https://youtu.be/CEOenul_C_E)
 
 **Notebook:** [`agentic_eda_ai_data_science_team.ipynb`](agentic_eda_ai_data_science_team.ipynb)
 

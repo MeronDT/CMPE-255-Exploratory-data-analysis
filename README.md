@@ -4,8 +4,8 @@ Two parts:
 
 | | What | Where | Video walkthrough |
 |---|---|---|---|
-| **Part 1** | Manual + automated EDA, cleaning, imputation, anomaly removal, clustering, feature engineering and selection, and AutoViML models on two Kaggle datasets: one **tabular** (Airbnb NYC 2019) and one **time series** (Daily Delhi Climate) | [`part1/`](part1/) | [YouTube: Part 1](https://youtu.be/PART1_VIDEO_ID) |
-| **Part 2** | The same EDA done by **AI agents** instead of by hand, using the open-source [AI Data Science Team](https://github.com/business-science/ai-data-science-team) (LangGraph + OpenAI), with the agents' findings checked against Part 1 | [`part2/`](part2/) | [YouTube: Part 2](https://youtu.be/PART2_VIDEO_ID) |
+| **Part 1** | Manual + automated EDA, cleaning, imputation, anomaly removal, clustering, feature engineering and selection, and AutoViML models on two Kaggle datasets: one **tabular** (Airbnb NYC 2019) and one **time series** (Daily Delhi Climate) | [`part1/`](part1/) | [YouTube: Part 1](https://youtu.be/h2lWZXCk91s) |
+| **Part 2** | The same EDA done by **AI agents** instead of by hand, using the open-source [AI Data Science Team](https://github.com/business-science/ai-data-science-team) (LangGraph + OpenAI), with the agents' findings checked against Part 1 | [`part2/`](part2/) | [YouTube: Part 2](https://youtu.be/CEOenul_C_E) |
 
 All notebooks are committed **already executed**, so every output, chart and model score can be read on GitHub
 without running anything.
