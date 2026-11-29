@@ -1,0 +1,14 @@
+# Python 3.12. AutoViML 0.2.x needs these pins to import cleanly.
+autoviml==0.2.2
+pandas<2.2
+scipy==1.11.4
+ipython<9
+setuptools<81
+autoviz
+sweetviz
+pandas-dq
+missingno
+statsmodels
+seaborn
+matplotlib
+jupyter

@@ -1,0 +1,15 @@
+dataset,agent,question,tools / steps,seconds
+airbnb,EDAToolsAgent,"Describe this Airbnb dataset: what the columns are, their types, and summary statistics. Then point out any data-quality problems you see.",explain_data,9.6
+airbnb,EDAToolsAgent,"Visualize the missing data in this dataset (use a sample of 5000 rows) and explain the pattern. Are the missing values random, or related to each other?",visualize_missing,6.6
+airbnb,EDAToolsAgent,"Which features are most related to price? Use a correlation funnel with price as the target (drop id, host_id, name, host_name and last_review first if needed) and interpret the top drivers.",FAILED: ValueError,11.6
+airbnb,EDAToolsAgent,Which features are most related to price? Use a correlation funnel with price as the target and interpret the top drivers.,generate_correlation_funnel,4.6
+airbnb,EDAToolsAgent,Generate a Sweetviz report for this dataset with price as the target. Save it to the directory 'outputs/reports' as 'airbnb_sweetviz.html'.,generate_sweetviz_report,11.6
+airbnb,PandasDataAnalyst,Show the median price for each neighbourhood_group and room_type combination as a grouped bar chart.,data_wrangled + plotly_graph,18.6
+airbnb,PandasDataAnalyst,"Plot a map-style scatter of listings (longitude on x, latitude on y) coloured by log of price, using only listings priced under 500 dollars and a random sample of 5000 rows.",FAILED: error,21.8
+airbnb,PandasDataAnalyst,"Which 10 neighbourhoods have the highest median price, among neighbourhoods with at least 50 listings? Show a horizontal bar chart.",data_wrangled + plotly_graph,19.1
+airbnb,DataCleaningAgent,clean for price model,recommend -> write code -> execute,55.1
+delhi,EDAToolsAgent,Describe this daily weather time series and its summary statistics. Flag any values that look physically impossible.,"explain_data, describe_dataset",4.8
+delhi,PandasDataAnalyst,Convert date to a datetime and plot the monthly average meantemp and humidity over time as two lines.,data_wrangled + plotly_graph,25.2
+delhi,PandasDataAnalyst,"Find all rows where meanpressure is below 950 or above 1050 hPa and plot meanpressure over time, highlighting those rows in red.",data_wrangled + plotly_graph,28.9
+delhi,PandasDataAnalyst,"Show the average meantemp, humidity and wind_speed by calendar month (1-12) as a line chart with one line per variable, to show the seasonal cycle.",data_wrangled + plotly_graph,18.3
+delhi,DataCleaningAgent,clean time series,recommend -> write code -> execute,28.7

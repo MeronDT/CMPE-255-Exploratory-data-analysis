@@ -1,0 +1,10 @@
+# Python 3.12. Separate environment from part1 (AutoViML pins conflict with LangChain).
+ai-data-science-team==0.0.0.9017
+langchain-openai
+python-dotenv
+sweetviz
+missingno
+pytimetk
+plotly
+kaleido
+jupyter

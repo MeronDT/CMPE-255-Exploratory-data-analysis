@@ -1,0 +1,42 @@
+An error occurred during data cleaning: Function execution failed: [WinError 10106] The requested service provider could not be loaded or initialized\nTraceback (most recent call last):
+  File "<string>", line 210, in main
+  File "<string>", line 8, in data_cleaner
+  File "<string>", line 60, in _safe_import
+  File "C:\Users\meron\CMPE-255-Exploratory-data-analysis\.venv-agents\Lib\site-packages\sklearn\__init__.py", line 70, in <module>
+    from sklearn.base import clone  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\meron\CMPE-255-Exploratory-data-analysis\.venv-agents\Lib\site-packages\sklearn\base.py", line 20, in <module>
+    from sklearn.utils._metadata_requests import _MetadataRequester, _routing_enabled
+  File "C:\Users\meron\CMPE-255-Exploratory-data-analysis\.venv-agents\Lib\site-packages\sklearn\utils\__init__.py", line 9, in <module>
+    from sklearn.utils._chunking import gen_batches, gen_even_slices
+  File "C:\Users\meron\CMPE-255-Exploratory-data-analysis\.venv-agents\Lib\site-packages\sklearn\utils\_chunking.py", line 11, in <module>
+    from sklearn.utils._param_validation import Interval, validate_params
+  File "C:\Users\meron\CMPE-255-Exploratory-data-analysis\.venv-agents\Lib\site-packages\sklearn\utils\_param_validation.py", line 17, in <module>
+    from sklearn.utils.validation import _is_arraylike_not_scalar
+  File "C:\Users\meron\CMPE-255-Exploratory-data-analysis\.venv-agents\Lib\site-packages\sklearn\utils\validation.py", line 13, in <module>
+    import joblib
+  File "C:\Users\meron\CMPE-255-Exploratory-data-analysis\.venv-agents\Lib\site-packages\joblib\__init__.py", line 120, in <module>
+    from .memory import MemorizedResult, Memory, expires_after, register_store_backend
+  File "C:\Users\meron\CMPE-255-Exploratory-data-analysis\.venv-agents\Lib\site-packages\joblib\memory.py", line 11, in <module>
+    import asyncio
+  File "C:\Users\meron\AppData\Local\Programs\Python\Python312\Lib\asyncio\__init__.py", line 43, in <module>
+    from .windows_events import *
+  File "C:\Users\meron\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py", line 8, in <module>
+    import _overlapped
+OSError: [WinError 10106] The requested service provider could not be loaded or initialized
+
+An error occurred during data cleaning: Function execution failed: Object of type Timestamp is not JSON serializable\nTraceback (most recent call last):
+  File "<string>", line 212, in main
+  File "C:\Users\meron\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\meron\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\meron\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\meron\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Timestamp is not JSON serializable
+

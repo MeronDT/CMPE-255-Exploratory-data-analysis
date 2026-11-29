@@ -1,0 +1,8 @@
+.venv/
+.venv-agents/
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# AutoViML writes model pickles / scratch CSVs here; large and regenerable
+part1/outputs/
